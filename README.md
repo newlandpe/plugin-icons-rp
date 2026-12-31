@@ -4,6 +4,8 @@ Standalone resource pack with shared 16×16 icons used by PocketMine-MP plugin f
 
 ## Install
 
+Releases include the default pack and a `colored` variant. To use colored icons, replace `newland-plugin-icons.zip` below with `newland-plugin-icons-colored.zip`.
+
 Download the `.mcpack` from a release, and add it to the PocketMine-MP server's `resource_packs/` directory. Add its filename to `resource_packs.yml`:
 
 ```yaml
@@ -18,7 +20,7 @@ NewLand Games plugins use these paths as their default button icons and allow ch
 
 ## Build
 
-GitHub Actions validates and builds the pack on pushes to `main`, pull requests, and manual runs using [bedrock-pack-action](https://github.com/newlandpe/bedrock-pack-action). Pushing a `v*` tag publishes `newland-plugin-icons.mcpack`, `newland-plugin-icons.zip`, and `SHA256SUMS.txt` in a GitHub Release.
+GitHub Actions validates and builds the default pack and its style variants on pushes to `main`, pull requests, and manual runs using [bedrock-pack-action](https://github.com/newlandpe/bedrock-pack-action). Pushing a `v*` tag publishes the `.mcpack` and `.zip` files for each variant, along with `SHA256SUMS.txt`, in a GitHub Release.
 
 ## Contributing
 
