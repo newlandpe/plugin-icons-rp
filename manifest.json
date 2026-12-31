@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "NewLand Plugin Icons",
+    "description": "Shared form button icons for Newlandpe PocketMine-MP plugins.",
+    "uuid": "6a98b4cb-9c1a-4683-8e0b-7ccab78e9b6d",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      16,
+      100
+    ]
+  },
+  "modules": [
+    {
+      "description": "Shared form button icons for Newlandpe PocketMine-MP plugins.",
+      "type": "resources",
+      "uuid": "bf1a7db9-719d-4c8a-a18e-d37f678eb299",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
