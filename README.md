@@ -6,7 +6,7 @@ The pack contains the shared icons at `textures/newland/icons/<name>.png`. Form 
 
 ## Install
 
-Download the `.mcpack` from a release, or build it locally as described below, and add it to the PocketMine-MP server's `resource_packs/` directory. Add its filename to `resource_packs.yml`:
+Download the `.mcpack` from a release, and add it to the PocketMine-MP server's `resource_packs/` directory. Add its filename to `resource_packs.yml`:
 
 ```yaml
 force_resources: true
@@ -20,12 +20,4 @@ Newlandpe plugins use these paths as their default button icons and allow changi
 
 ## Build
 
-Run:
-
-```sh
-python3 scripts/validate.py
-python3 scripts/build.py
-```
-
-The build creates `build/newland-plugin-icons.mcpack`, `build/newland-plugin-icons.zip`, and `build/SHA256SUMS.txt`.
-
+Pushing a `v*` tag builds and releases the pack with [bedrock-pack-action](https://github.com/newlandpe/bedrock-pack-action).
