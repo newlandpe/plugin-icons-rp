@@ -19,3 +19,7 @@ Newlandpe plugins use these paths as their default button icons and allow changi
 ## Build
 
 GitHub Actions validates and builds the pack on pushes to `main`, pull requests, and manual runs using [bedrock-pack-action](https://github.com/newlandpe/bedrock-pack-action). Pushing a `v*` tag publishes `newland-plugin-icons.mcpack`, `newland-plugin-icons.zip`, and `SHA256SUMS.txt` in a GitHub Release.
+
+## License
+
+This project is licensed under the CSSM Unlimited License v2.0 (CSSM-ULv2). Please note that this is a custom license. See the [LICENSE](LICENSE) file for details.
