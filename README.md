@@ -1,4 +1,4 @@
-# NewLand Plugin Icons
+# NewLand Plugin Icons [![Build](https://github.com/newlandpe/plugin-icons-rp/actions/workflows/build.yml/badge.svg)](https://github.com/newlandpe/plugin-icons-rp/actions/workflows/build.yml)
 
 Standalone resource pack with the shared 16×16 icons used by Newlandpe PocketMine-MP plugin forms.
 
@@ -20,4 +20,4 @@ Newlandpe plugins use these paths as their default button icons and allow changi
 
 ## Build
 
-Pushing a `v*` tag builds and releases the pack with [bedrock-pack-action](https://github.com/newlandpe/bedrock-pack-action).
+GitHub Actions validates and builds the pack on pushes to `main`, pull requests, and manual runs using [bedrock-pack-action](https://github.com/newlandpe/bedrock-pack-action). Pushing a `v*` tag publishes `newland-plugin-icons.mcpack`, `newland-plugin-icons.zip`, and `SHA256SUMS.txt` in a GitHub Release.
