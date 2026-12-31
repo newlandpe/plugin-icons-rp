@@ -1,6 +1,6 @@
 # <img src="pack_icon.png" align="right" width="128" alt="NewLand Plugin Icons logo">NewLand Plugin Icons [![Build](https://github.com/newlandpe/plugin-icons-rp/actions/workflows/build.yml/badge.svg)](https://github.com/newlandpe/plugin-icons-rp/actions/workflows/build.yml)
 
-Standalone resource pack with the shared 16×16 icons used by NewLand PocketMine-MP plugin forms, stored at `textures/newland/icons/<name>.png`; form image paths omit the `.png` suffix, for example `textures/newland/icons/back`.
+Standalone resource pack with shared 16×16 icons used by PocketMine-MP plugin forms across the NewLand Games network, stored at `textures/newland/icons/<name>.png`; form image paths omit the `.png` suffix, for example `textures/newland/icons/back`.
 
 ## Install
 
@@ -14,7 +14,7 @@ resource_stack:
 
 The archive may be named `.zip` on the server. Set `force_resources` to `true` when players must accept the pack to see the form icons. Alternatively, merge `textures/newland/icons/` into another resource pack already sent by the server.
 
-NewLand plugins use these paths as their default button icons and allow changing or clearing each configured icon. An HTTP(S) value selects a URL image where supported.
+NewLand Games plugins use these paths as their default button icons and allow changing or clearing each configured icon. An HTTP(S) value selects a URL image where supported.
 
 ## Build
 
