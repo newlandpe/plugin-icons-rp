@@ -1,6 +1,6 @@
 # <img src="pack_icon.png" align="right" width="128" alt="NewLand Plugin Icons logo">NewLand Plugin Icons [![Build](https://github.com/newlandpe/plugin-icons-rp/actions/workflows/build.yml/badge.svg)](https://github.com/newlandpe/plugin-icons-rp/actions/workflows/build.yml)
 
-Standalone resource pack with the shared 16×16 icons used by Newlandpe PocketMine-MP plugin forms. The pack contains the shared icons at `textures/newland/icons/<name>.png`. Form image paths omit the `.png` suffix, for example `textures/newland/icons/back`.
+Standalone resource pack with the shared 16×16 icons used by Newlandpe PocketMine-MP plugin forms, stored at `textures/newland/icons/<name>.png`; form image paths omit the `.png` suffix, for example `textures/newland/icons/back`.
 
 ## Install
 
